@@ -14,20 +14,6 @@ Criamos:
 
 ---
 
-# 🚀 Projetos
-
-## ESCAPE
-
-Plataforma emocional e espiritual criada para ajudar pessoas através da tecnologia.
-
-> “Tecnologia para restaurar vidas.”
-
-## ZapCommerce
-
-Projeto focado em soluções digitais e experiências modernas para negócios.
-
----
-
 # 🌎 Visão
 
 Transformar ideias em soluções digitais que possam impactar pessoas de verdade.
