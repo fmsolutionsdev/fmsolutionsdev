@@ -1,16 +1,61 @@
-## Hi there 👋
+# 💻 FM Solutions
 
-<!--
-**fmsolutionsdev/fmsolutionsdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Tecnologia para restaurar vidas.
 
-Here are some ideas to get you started:
+A FM Solutions é um projeto focado no desenvolvimento de soluções digitais com propósito humano, emocional e tecnológico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Criamos:
+
+* 📱 Apps
+* ⚙️ Sistemas
+* 🤖 Automações
+* 🌐 Plataformas digitais
+* 💡 Ideias em desenvolvimento
+
+---
+
+# 🚀 Projetos
+
+## ESCAPE
+
+Plataforma emocional e espiritual criada para ajudar pessoas através da tecnologia.
+
+> “Tecnologia para restaurar vidas.”
+
+## ZapCommerce
+
+Projeto focado em soluções digitais e experiências modernas para negócios.
+
+---
+
+# 🌎 Visão
+
+Transformar ideias em soluções digitais que possam impactar pessoas de verdade.
+
+Acreditamos que tecnologia pode:
+
+* conectar,
+* ajudar,
+* evoluir,
+* transformar,
+* restaurar vidas.
+
+---
+
+# 🛠️ Em construção
+
+A FM Solutions está em constante evolução.
+
+Cada projeto representa:
+
+* aprendizado,
+* desenvolvimento,
+* criatividade,
+* visão de futuro.
+
+---
+
+# 📌 Links
+
+📷 Instagram: @fmsolutions.dv
+🐦 Twitter/X: @fmsolutions.dv
